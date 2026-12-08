@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Latice — Scotty Dev</title>
-    <meta name="description" content="Latice : jeu de société en Java/JavaFX repris en solo après un projet de groupe (SAE 1ère année). Mode solo contre une IA, aide au placement, historique, thèmes visuels, 35 tests JUnit 5.">
+    <meta name="description" content="Latice v2.0 : jeu de société en Java 17 / JavaFX 22 distribué sur macOS, Windows et Linux. IA 3 niveaux, replays en direct, Best-of-3, Chrono Blitz, profils & trophées, 67 tests JUnit 5 et SpotBugs.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Scotty Delmart">
     <meta name="theme-color" content="#570000">
@@ -13,9 +13,9 @@
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Scotty Dev">
     <meta property="og:title" content="Latice — Scotty Dev">
-    <meta property="og:description" content="Jeu de société en Java/JavaFX repris en solo : mode IA, aide au placement, historique, thèmes visuels, 35 tests JUnit 5.">
+    <meta property="og:description" content="Jeu de société en Java 17 / JavaFX 22 distribué sur macOS, Windows et Linux : IA 3 niveaux, replays en direct, Best-of-3, Blitz, profils/trophées, 67 tests JUnit 5.">
     <meta property="og:url" content="https://scotty-dev.netlify.app/pages/latice.html">
-    <meta property="og:image" content="https://scotty-dev.netlify.app/assets/images/projets/latice.jpg">
+    <meta property="og:image" content="https://scotty-dev.netlify.app/assets/images/projets/latice-plateau.png">
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png?v=20260226c">
     <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon-64.png?v=20260226c">
@@ -68,12 +68,37 @@
         <!-- Hero -->
         <section class="portfolio-hero">
             <div class="container">
-                <span class="latice-status-badge">🎲 Projet personnel</span>
+                <span class="latice-status-badge">🎲 Projet personnel · v2.0.1</span>
                 <h1 class="portfolio-main-title">
                     Latice
-                    <span class="portfolio-subtitle">Jeu de société en Java/JavaFX, repris en solo</span>
+                    <span class="portfolio-subtitle">Jeu de société en Java 17 / JavaFX 22 — macOS, Windows &amp; Linux</span>
                 </h1>
-                <p class="portfolio-intro">Un jeu de plateau au tour par tour développé en équipe pendant une SAE de 1ère année de BUT Informatique, que j'ai repris seul pour le pousser bien au-delà du rendu de départ : mode solo contre une IA, aide au placement, personnalisation, historique de parties, et une interface entièrement repensée.</p>
+                <p class="portfolio-intro">Un jeu de plateau au tour par tour développé en équipe pendant une SAE de 1ère année de BUT Informatique, que j'ai repris seul jusqu'à une véritable v2.0 distribuable : direction artistique « Océan Nocturne &amp; Mosaïque Dorée », IA à 3 niveaux, replays en direct, mode Chrono Blitz, séries Best-of-3, profils avec trophées, 67 tests JUnit 5, SpotBugs à 0 erreur et installateurs natifs pour tous les OS.</p>
+                <div class="cta-buttons" style="margin-top: 1.5rem;">
+                    <a href="https://github.com/sdelmart/latice/releases/latest" target="_blank" rel="noopener noreferrer" class="glow-genz-button" style="text-decoration: none; display: inline-block;">⬇ Télécharger (macOS / Win / Linux)</a>
+                    <a href="https://github.com/sdelmart/latice" target="_blank" rel="noopener noreferrer" class="glow-genz-button secondary" style="text-decoration: none; display: inline-block;">Voir sur GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aperçu visuel -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🖼️ Aperçu de la v2.0</h2>
+                <div class="card-details" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div class="detail-item" style="padding: 1rem;">
+                        <img src="../assets/images/projets/latice-accueil.png" alt="Menu principal Latice v2.0" style="width: 100%; border-radius: 10px; display: block;">
+                        <p style="margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.85;">Écran d'accueil 2 colonnes avec mosaïque animée et navigation en fondu.</p>
+                    </div>
+                    <div class="detail-item" style="padding: 1rem;">
+                        <img src="../assets/images/projets/latice-plateau.png" alt="Plateau de jeu Latice v2.0" style="width: 100%; border-radius: 10px; display: block;">
+                        <p style="margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.85;">Plateau 9×9, HUD actif, mode Série Best-of-3, Chrono Blitz et bouton Indice.</p>
+                    </div>
+                    <div class="detail-item" style="padding: 1rem;">
+                        <img src="../assets/images/projets/latice-fin.png" alt="Écran de fin de partie et trophées" style="width: 100%; border-radius: 10px; display: block;">
+                        <p style="margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.85;">Podium animé, suivi de série et bannière de trophées débloqués.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -121,23 +146,23 @@
                             </tr>
                             <tr>
                                 <td>Interface</td>
-                                <td>JavaFX 21 + FXML</td>
-                                <td>Séparation vue/contrôleur native, CSS pour le thème, drag & drop intégré</td>
+                                <td>JavaFX 22 + FXML + CSS</td>
+                                <td>Séparation vue/contrôleur native, thème « Océan Nocturne », animations, clic-pour-poser &amp; glisser-déposer</td>
                             </tr>
                             <tr>
-                                <td>Build</td>
-                                <td>Maven + Maven Wrapper</td>
-                                <td>Aucune installation requise ; les dépendances JavaFX natives se résolvent automatiquement par OS/architecture</td>
+                                <td>Build &amp; Distribution</td>
+                                <td>Maven + jpackage + GitHub Actions</td>
+                                <td>Installateurs natifs autonomes (sans Java requis) pour macOS ARM64/Intel (.dmg), Windows (.msi/.zip) et Linux (.deb/.tar.gz)</td>
                             </tr>
                             <tr>
-                                <td>Tests</td>
-                                <td>JUnit 5</td>
-                                <td>35 tests : logique de jeu d'origine + IA + format de l'historique</td>
+                                <td>Qualité &amp; Tests</td>
+                                <td>JUnit 5 + JaCoCo + SpotBugs + TestFX</td>
+                                <td>67 tests automatisés, couverture JaCoCo et analyse statique SpotBugs bloquante (0 erreur, 0 avertissement) en CI multi-OS</td>
                             </tr>
                             <tr>
                                 <td>Persistance</td>
-                                <td>java.util.prefs + fichier CSV local</td>
-                                <td>Préférences (musique, thème, couleurs) et historique de parties sans base de données, adapté à une appli desktop mono-utilisateur</td>
+                                <td>SQLite + java.util.prefs + Properties</td>
+                                <td>Base SQLite locale pour l'historique &amp; les replays coup par coup, profils, trophées et sauvegarde/reprise automatique</td>
                             </tr>
                         </tbody>
                     </table>
@@ -151,31 +176,32 @@
                 <h2 class="section-title">🧩 Fonctionnalités</h2>
                 <div class="card-details">
                     <div class="detail-item">
-                        <h3>Menu principal</h3>
+                        <h3>Modes de jeu &amp; ergonomie</h3>
                         <ul>
-                            <li>Navigation façon jeu vidéo, écrans en fondu (Jouer, Profils, Règles, Paramètres, Crédits)</li>
-                            <li>Choix du fond d'écran (dégradés + photos), musique et effets sonores, tout persistant</li>
+                            <li>2 joueurs local ou Solo contre une IA à 3 niveaux (Facile, Normale, Difficile avec achat d'actions sup.)</li>
+                            <li>Mode Série Best-of-3, Chrono Blitz (20 s / 30 s) et sauvegarde/reprise automatique</li>
+                            <li>Glisser-déposer avec aperçu de tuile, clic-pour-poser, surbrillance du dernier coup, bouton Indice (H) et validation auto de fin de tour</li>
                         </ul>
                     </div>
                     <div class="detail-item">
-                        <h3>Partie</h3>
+                        <h3>Profils, Trophées &amp; Replays</h3>
                         <ul>
-                            <li>Mode 2 joueurs ou solo contre une IA</li>
-                            <li>Aide au placement : surbrillance des cases légales pendant le glisser-déposer</li>
-                            <li>Personnalisation : pseudo et couleur par joueur, mémorisés d'une partie à l'autre</li>
+                            <li>Profils joueurs personnalisables avec statistiques (parties, victoires, taux %, record, série)</li>
+                            <li>7 succès à débloquer (Coup royal +4 pts, Maître du Blitz, Tombeur de l'IA, Champion Bo3…)</li>
+                            <li>Lecteur de replays en direct coup par coup (lecture/pause, pas-à-pas, 1×/2×, renommer/supprimer)</li>
                         </ul>
                     </div>
                     <div class="detail-item">
-                        <h3>Intelligence artificielle</h3>
-                        <p>Stratégie gloutonne : à chaque tour, l'IA évalue toutes les positions légales pour chaque tuile de son rack et joue le coup qui rapporte le plus de points, selon les mêmes règles qu'un joueur humain. Aucune dépendance JavaFX dans le moteur de décision — testable unitairement, sans lancer l'interface graphique.</p>
+                        <h3>Règles illustrées &amp; Paramètres</h3>
+                        <ul>
+                            <li>Règles du jeu illustrées en 7 cartes claires accessibles depuis le menu</li>
+                            <li>Paramètres en 2 onglets (Audio &amp; Visuel / Jeu &amp; IA) : pistes musicales, volume, galerie de fonds, vitesse IA</li>
+                            <li>Icône d'application transparente native (Dock macOS, .icns / .ico / .png)</li>
+                        </ul>
                     </div>
                     <div class="detail-item">
-                        <h3>Fin de partie & historique</h3>
-                        <ul>
-                            <li>Scores détaillés par joueur, vainqueur mis en avant</li>
-                            <li>Rejouer ou retourner au menu directement depuis l'écran de fin</li>
-                            <li>Historique des parties consultable depuis le menu principal</li>
-                        </ul>
+                        <h3>Distribution multi-OS</h3>
+                        <p>Chaque tag GitHub déclenche le pipeline <code>release.yml</code> qui compile, vérifie les ressources et natifs JavaFX (<code>--verifier-ressources</code>), puis publie les archives et installeurs natifs pour macOS (Apple Silicon &amp; Intel), Windows x64 et Linux (x64 &amp; ARM64) avec <code>SHA256SUMS.txt</code>.</p>
                     </div>
                 </div>
             </div>
@@ -186,19 +212,21 @@
             <div class="container">
                 <h2 class="section-title">🏗️ Architecture</h2>
                 <pre class="latice-architecture">latice.metier          (logique pure, sans JavaFX — testable seule)
-├── Plateau, Joueur, Rack, Pioche, Tuile, Arbitre   (règles d'origine)
-├── JoueurArtificiel                                 (IA : choix du meilleur coup)
-└── HistoriqueParties                                (persistance des scores en CSV)
+├── Regles, Partie                                   (moteur de règles &amp; état complet + journal des coups)
+├── Plateau, Joueur, Rack, Pioche, Tuile, Arbitre   (entités du jeu)
+├── JoueurArtificiel                                 (IA 3 niveaux : Facile / Normale / Difficile)
+├── HistoriqueParties                                (SQLite : scores, stats &amp; replays complets)
+└── Sauvegarde, GestionProfils, SuccesJeu            (persistance locale dans ~/.latice/)
 
-latice.controleur       (un contrôleur JavaFX par écran FXML)
-├── ControleurAccueil, ControleurDeJeu, ControleurParametres, ...
-├── Musique / EffetsSonores        (MediaPlayer vs AudioClip, séparés par usage)
-├── ThemeVisuel                    (fond d'écran choisi, partagé en direct entre fenêtres)
-└── Navigation                     (point d'entrée commun : ouvrir le menu / démarrer une partie,
-                                     réutilisé par le lancement de l'appli ET par "Rejouer"/"Menu principal")
+latice.controleur       (couche d'affichage JavaFX)
+├── ControleurAccueil, ControleurDeJeu, ControleurFinDePartie, ControleurParametres
+├── FenetreReplay                  (lecteur de replay en direct coup par coup)
+├── Musique / EffetsSonores        (MediaPlayer vs AudioClip, calibrés et séparés)
+├── ThemeVisuel / PreferencesJeu   (thèmes, difficulté/vitesse IA, animations)
+└── Navigation                     (point d'entrée unifié : accueil, partie, Best-of-3, reprise)
 
-src/main/resources/ihm/*.fxml       (mise en page de chaque écran)
-src/main/resources/css/theme.css    (thème visuel partagé par tous les écrans)</pre>
+src/main/resources/ihm/*.fxml       (écrans FXML)
+src/main/resources/css/theme.css    (design system « Océan Nocturne &amp; Mosaïque Dorée »)</pre>
             </div>
         </section>
 
@@ -240,21 +268,6 @@ src/main/resources/css/theme.css    (thème visuel partagé par tous les écrans
                             <p class="card-description">Le <code>pom.xml</code> d'origine ne déclarait aucune dépendance JavaFX (le projet ne compilait que dans un IDE configuré manuellement) et plusieurs chemins de ressources utilisaient une casse différente du dossier réel — invisible sur macOS (insensible à la casse) mais qui aurait cassé sous Linux. Correction des chemins, et ajout des dépendances <code>org.openjfx</code> : leurs artefacts embarquent des profils Maven activés automatiquement selon la plateforme de build, donc le même <code>pom.xml</code> télécharge le bon binaire natif (Windows/Linux/macOS Intel ou Apple Silicon) sans configuration manuelle.</p>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Roadmap -->
-        <section class="section">
-            <div class="container">
-                <h2 class="section-title">🗺️ Pistes d'amélioration</h2>
-                <div class="detail-item latice-roadmap">
-                    <ul>
-                        <li>IA plus stratégique (anticiper plusieurs coups à l'avance, pas seulement le meilleur coup immédiat)</li>
-                        <li>Support de 3-4 joueurs (le moteur de règles est actuellement câblé pour 2)</li>
-                        <li>Sauvegarde et reprise d'une partie en cours</li>
-                        <li>Intégration continue (GitHub Actions) pour lancer les tests à chaque commit</li>
-                    </ul>
                 </div>
             </div>
         </section>

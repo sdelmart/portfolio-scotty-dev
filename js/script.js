@@ -224,8 +224,8 @@ const I18N = {
                 short: 'SAE pour Legrand, en équipe de 5 : un éditeur web de modes opératoires pour remplacer Excel. Ma part : base de données, sécurité, recherche.'
             },
             latice: {
-                title: 'Latice — Jeu en Java',
-                short: 'Jeu de société Latice en Java/JavaFX, repris en solo : mode IA, aide au placement, historique et 35 tests JUnit 5.'
+                title: 'Latice — Jeu en Java (v2.0)',
+                short: 'Jeu de société en Java 17 / JavaFX 22 distribué sur macOS, Windows et Linux : IA 3 niveaux, replays en direct, Best-of-3, Blitz, profils/trophées et 67 tests JUnit 5.'
             },
             details: 'Voir le détail',
             viewAll: 'Voir tout mon portfolio'
@@ -438,8 +438,8 @@ const I18N = {
                 short: 'SAE for Legrand, in a team of 5: a web editor for operating procedures to replace Excel. My part: database, security, search.'
             },
             latice: {
-                title: 'Latice — Java game',
-                short: 'Latice board game in Java/JavaFX, reworked solo: AI mode, placement hints, game history and 35 JUnit 5 tests.'
+                title: 'Latice — Java game (v2.0)',
+                short: 'Board game in Java 17 / JavaFX 22 packaged for macOS, Windows & Linux: 3-level AI, live replays, Best-of-3, Blitz, profiles/achievements and 67 JUnit 5 tests.'
             },
             details: 'View details',
             viewAll: 'View my full portfolio'
