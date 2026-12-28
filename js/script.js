@@ -529,6 +529,20 @@ function collectDetailPageUnits(main) {
     return units;
 }
 
+// Un même texte (« Page détaillée du projet ») sert à plusieurs liens : quand tout l'élément
+// est un lien, seul son texte est traduit et l'adresse de la version française est gardée.
+function keepOriginalLink(element, key, fr) {
+    const label = normalizeDetailText(element.textContent);
+    const original = document.createElement('template');
+    original.innerHTML = fr;
+    const links = original.content.querySelectorAll('a');
+    if (links.length !== 1 || normalizeDetailText(links[0].textContent) !== key) {
+        return;
+    }
+    links[0].textContent = label;
+    element.replaceChildren(original.content);
+}
+
 function applyDetailPageTranslation(language) {
     const translations = globalThis.PAGE_TRANSLATIONS_EN;
     const main = document.querySelector('main');
@@ -547,6 +561,9 @@ function applyDetailPageTranslation(language) {
     detailPageState.units.forEach(({ element, key, fr }) => {
         const translated = translations[key];
         element.innerHTML = english && translated ? translated : fr;
+        if (english && translated) {
+            keepOriginalLink(element, key, fr);
+        }
     });
     detailPageState.images.forEach(({ img, fr }) => {
         img.alt = (english && translations['alt:' + fr]) || fr;
