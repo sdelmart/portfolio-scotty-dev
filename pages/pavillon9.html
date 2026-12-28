@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavillon 9 — Scotty Dev</title>
+    <meta name="description" content="Pavillon 9 : jeu d'horreur 3D à la première personne pour Windows et tablette Android. Godot 4, GDScript typé, IA d'une créature aveugle qui chasse au bruit, éclairage précalculé, 1 021 tests automatisés, versions fabriquées par GitHub Actions.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Scotty Delmart">
+    <meta name="theme-color" content="#570000">
+    <link rel="canonical" href="https://scotty-dev.netlify.app/pages/pavillon9.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Scotty Dev">
+    <meta property="og:title" content="Pavillon 9 — Scotty Dev">
+    <meta property="og:description" content="Un hôpital psychiatrique abandonné, une sœur disparue, et un ancien patient aveugle qui entend tout. Jeu d'horreur développé avec Godot 4.">
+    <meta property="og:url" content="https://scotty-dev.netlify.app/pages/pavillon9.html">
+    <meta property="og:image" content="https://scotty-dev.netlify.app/assets/images/projets/pavillon9-porte.jpg">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png?v=20260226c">
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon-64.png?v=20260226c">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=20260226c">
+    <link rel="stylesheet" href="../css/style.css?v=20261081">
+    <link rel="stylesheet" href="../css/portfolio-style.css?v=20261065">
+    <link rel="stylesheet" href="../css/pavillon9-style.css?v=20261228">
+</head>
+<body>
+    <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
+    <header id="navbar">
+        <nav class="nav-container" aria-label="Navigation principale">
+            <div class="logo">
+                <a href="../index.html#home" style="text-decoration: none; color: inherit;">scotty<span class="logo-accent">-dev</span></a>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html#home" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="../index.html#about" class="nav-link" data-i18n="nav.about">Compétences</a></li>
+                <li><a href="../index.html#parcours" class="nav-link" data-i18n="nav.parcours">Parcours</a></li>
+                <li><a href="../index.html#projects" class="nav-link" data-i18n="nav.projects">Projets</a></li>
+                <li><a href="../index.html#pro" class="nav-link" data-i18n="nav.pro">Freelance</a></li>
+                <li><a href="../index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">Portfolio</a></li>
+            </ul>
+
+            <div class="nav-social">
+                <a href="https://www.linkedin.com/in/scotty-delmart/" aria-label="LinkedIn" class="social-icon" target="_blank" rel="noopener noreferrer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                </a>
+                <a href="https://github.com/sdelmart" aria-label="GitHub" class="social-icon" target="_blank" rel="noopener noreferrer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+                <button id="lang-toggle" class="lang-toggle" type="button">FR / EN</button>
+            </div>
+
+            <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" data-i18n-aria-label="a11y.menu" aria-controls="nav-menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="contenu">
+        <section class="portfolio-hero">
+            <div class="container">
+                <span class="p9-status-badge">🔦 Projet personnel — v1.1.0</span>
+                <h1 class="portfolio-main-title">
+                    Pavillon 9
+                    <span class="portfolio-subtitle">Jeu d'horreur à la première personne — PC et tablette</span>
+                </h1>
+                <p class="portfolio-intro">Un hôpital psychiatrique abandonné, une sœur disparue, et un ancien patient qui ne voit rien, mais entend tout. Développé avec Godot 4.</p>
+                <div class="p9-hero-links">
+                    <a href="#bande-annonce" class="glow-genz-button" style="text-decoration: none; display: inline-block;">▶ Voir la bande-annonce</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="bande-annonce">
+            <div class="container">
+                <h2 class="section-title">🎬 Bande-annonce</h2>
+                <div class="p9-trailer">
+                    <video id="p9-video" controls playsinline preload="none" poster="../assets/images/projets/pavillon9-porte.jpg" width="1920" height="1080" data-src-fr="../assets/videos/pavillon9-fr.mp4?v=1" data-src-en="../assets/videos/pavillon9-en.mp4?v=1" src="../assets/videos/pavillon9-fr.mp4?v=1"></video>
+                </div>
+                <p class="p9-note">Tous les plans sont filmés dans le jeu. À regarder au casque, le son compte beaucoup.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🎯 Le projet</h2>
+                <p class="p9-lead">Octobre 1994. Élise, étudiante en histoire, est entrée seule dans l'hôpital de Saint-Aubin, fermé depuis quinze ans. Elle n'en est jamais ressortie. Trois semaines plus tard, vous y entrez de nuit avec une lampe, un walkman et les cassettes qu'elle a laissées. Lucien, le patient 9-14, est toujours là. On lui a appris une seule chose : ramener les patients au Pavillon.</p>
+                <div class="card-details">
+                    <div class="detail-item">
+                        <h3>Pourquoi ce projet ?</h3>
+                        <ul>
+                            <li>Aller au bout d'un vrai jeu en 3D réaliste : une histoire complète, du premier écran au générique</li>
+                            <li>Faire peur avec le son et l'attente plutôt qu'avec des sursauts à répétition</li>
+                            <li>Faire tourner le même jeu sur un PC et sur une tablette</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Plateformes</h3>
+                        <p>Windows et tablette Android (conçu pour la Galaxy Tab S9). Clavier et souris, manette ou écran tactile. Textes en français et en anglais, voix en français.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">📊 Le projet en chiffres</h2>
+                <div class="p9-stats">
+                    <article class="stat-card">
+                        <p class="stat-value">3</p>
+                        <p class="stat-label">chapitres et une cinématique d'ouverture</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">4</p>
+                        <p class="stat-label">fins, selon ce qu'on a trouvé et choisi</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">23</p>
+                        <p class="stat-label">documents à trouver, dont 9 cassettes</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">57</p>
+                        <p class="stat-label">répliques doublées, 4 personnages</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">1 021</p>
+                        <p class="stat-label">tests automatisés</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">38 000</p>
+                        <p class="stat-label">lignes de code de jeu (GDScript)</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">3</p>
+                        <p class="stat-label">types de contrôles : clavier, manette, tactile</p>
+                    </article>
+                    <article class="stat-card">
+                        <p class="stat-value">0</p>
+                        <p class="stat-label">arme : on écoute, on se cache, on fuit</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">📸 Aperçu</h2>
+                <div class="p9-gallery">
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-facade.jpg" alt="Façade de l'hôpital derrière une grille, sous la pluie, avec une seule fenêtre éclairée" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>L'hôpital de Saint-Aubin, une fenêtre encore allumée</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-galerie.jpg" alt="Long couloir abandonné aux fenêtres brisées, éclairé par la lune" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>La galerie vitrée</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-refectoire.jpg" alt="Silhouette maigre affalée à une table du réfectoire, dans un rayon de lune" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Le réfectoire, et son dernier convive</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-souvenir.jpg" alt="Dortoir de 1961 baigné de lumière, une religieuse porte un plateau" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Souvenir de 1961 : la salle quand elle vivait encore</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-lettre.jpg" alt="Jeune homme en pyjama rayé écrivant une lettre à la lampe" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Lucien écrit à sa mère</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-tunnel.jpg" alt="Silhouette de Lucien au fond d'un tunnel de briques" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Le tunnel du personnel</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-blanchisserie.jpg" alt="Lucien devant une table de la blanchisserie, entre les draps suspendus" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>La blanchisserie : il plie encore les draps</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-couloir.jpg" alt="Couloir vu au ras du sol, les jambes de Lucien passent devant un fauteuil roulant" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Ne pas bouger</figcaption>
+                    </figure>
+                    <figure class="p9-gallery-item">
+                        <img src="../assets/images/projets/pavillon9-lucien.jpg" alt="Lucien de face, les bras écartés, dans un couloir carrelé" width="1600" height="670" loading="lazy" decoding="async">
+                        <figcaption>Lucien, patient 9-14</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🧩 Comment ça se joue</h2>
+                <div class="card-details p9-rules">
+                    <div class="detail-item">
+                        <h3>Le bruit est la règle</h3>
+                        <p>Lucien est aveugle. Marcher, courir, ouvrir une porte trop vite ou marcher dans l'eau : chaque geste s'entend plus ou moins loin. On apprend à jouer avec ses oreilles.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>La lumière rassure et trahit</h3>
+                        <p>La lampe use ses piles, et Lucien sent la chaleur d'une lumière trop proche.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Toujours vulnérable</h3>
+                        <p>Aucune arme. Un appareil photo à flash, une seringue ou une bouteille lancée au loin font gagner quelques secondes, rien de plus.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Une histoire à reconstituer</h3>
+                        <p>Lettres, registres et cassettes racontent ce qui s'est passé au Pavillon 9. Ce qu'on a trouvé change la fin.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>L'interface s'efface</h3>
+                        <p>Pas de barre de vie ni de carte à l'écran : l'état du personnage se lit dans l'image et s'entend dans son souffle.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Accessibilité</h3>
+                        <p>Trois difficultés, sous-titres des voix et des bruits importants, taille du texte, filtres pour daltoniens, réduction des flashs, des clignotements et des secousses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">⚙️ Stack technique</h2>
+                <div class="competences-table-wrapper">
+                    <table class="competences-table">
+                        <thead>
+                            <tr>
+                                <th>Domaine</th>
+                                <th>Choix</th>
+                                <th>Pourquoi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Moteur</td>
+                                <td>Godot 4.7 (GDScript typé)</td>
+                                <td>Libre, léger, et un seul projet pour le PC et la tablette</td>
+                            </tr>
+                            <tr>
+                                <td>Rendu</td>
+                                <td>Forward+ sur PC, Mobile sur tablette</td>
+                                <td>Lumière en grande partie précalculée, brouillard et ombres réservés aux endroits qui comptent</td>
+                            </tr>
+                            <tr>
+                                <td>IA de Lucien</td>
+                                <td>Machine à états + navigation</td>
+                                <td>Rôder, enquêter sur un bruit, fouiller, poursuivre, inspecter une cachette ; un « directeur de tension » règle les moments de calme et de pression</td>
+                            </tr>
+                            <tr>
+                                <td>Personnages</td>
+                                <td>Blender, MakeHuman, Mixamo</td>
+                                <td>Modèles libres redessinés, habillés et animés pour le jeu par des scripts</td>
+                            </tr>
+                            <tr>
+                                <td>Niveaux</td>
+                                <td>Générateurs maison</td>
+                                <td>Pièces, meubles et usure construits par des scripts : une correction s'applique partout en relançant le générateur</td>
+                            </tr>
+                            <tr>
+                                <td>Son</td>
+                                <td>Enregistrements libres + mixage Python</td>
+                                <td>Bruits étouffés par les murs, écho propre à chaque pièce, voix passées dans un effet cassette</td>
+                            </tr>
+                            <tr>
+                                <td>Tests</td>
+                                <td>GUT, sans écran</td>
+                                <td>1 021 tests, dont le nombre d'objets affichés par pièce, pour garder le jeu fluide</td>
+                            </tr>
+                            <tr>
+                                <td>CI/CD</td>
+                                <td>GitHub Actions</td>
+                                <td>Tests à chaque modification, versions Windows et Android fabriquées et publiées en un clic</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🔧 Défis techniques rencontrés</h2>
+                <div class="projects-list">
+                    <div class="portfolio-card slide-in-right">
+                        <div class="card-badge">01</div>
+                        <div class="card-content">
+                            <h3>Une créature qui chasse sans tricher</h3>
+                            <p class="card-description">Lucien ne reçoit jamais la position exacte du joueur. Il entend des bruits, affaiblis par les murs et les portes, puis fouille autour de ce qu'il a entendu : on peut donc vraiment le tromper en lançant une bouteille. Après un long calme, le jeu lui souffle seulement une pièce voisine, pour que la menace reste présente.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card slide-in-left">
+                        <div class="card-badge">02</div>
+                        <div class="card-content">
+                            <h3>L'image qui se figeait au pire moment</h3>
+                            <p class="card-description">La première apparition d'une pièce ou de Lucien bloquait l'image, le temps que la carte graphique prépare ses effets. Le jeu les dessine maintenant une première fois derrière un écran noir, avant la scène.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card slide-in-right">
+                        <div class="card-badge">03</div>
+                        <div class="card-content">
+                            <h3>Un hôpital entier sur une tablette</h3>
+                            <p class="card-description">Tout afficher était trop lourd. À la fabrication du niveau, un calcul détermine quelles pièces se voient depuis chaque endroit, portes ouvertes ou fermées ; le reste n'est pas dessiné.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card slide-in-left">
+                        <div class="card-badge">04</div>
+                        <div class="card-content">
+                            <h3>Des mouvements qui ne faisaient pas vrai</h3>
+                            <p class="card-description">Pieds qui glissent, genoux qui se tordent, gestes trop brusques : les animations ont été corrigées par des scripts, puis la vitesse de marche calée sur la longueur réelle des pas.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card slide-in-right">
+                        <div class="card-badge">05</div>
+                        <div class="card-content">
+                            <h3>Des voix sans studio</h3>
+                            <p class="card-description">Les personnages des cassettes sont doublés par des voix de synthèse inventées pour le jeu. Chaque réplique est enregistrée au moins trois fois avec une intention de jeu, puis la meilleure prise est choisie selon la clarté, le tempo et le timbre, avant une validation à l'oreille.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🤝 Méthode de travail</h2>
+                <div class="card-details">
+                    <div class="detail-item">
+                        <h3>Développé avec une IA comme binôme</h3>
+                        <p>J'ai développé Pavillon 9 en binôme avec une IA (Claude), qui a écrit l'essentiel du code. Mon rôle : direction du projet et game design, choix de l'histoire, de l'ambiance et des voix, préparation du modèle de la créature, parties de test jusqu'aux quatre fins, et retours précis sur la peur, les sons, les animations et les bugs.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Ce que ce projet m'a appris</h3>
+                        <ul>
+                            <li>Diriger un projet long avec une IA : cadrer, tester, corriger, et assumer le résultat</li>
+                            <li>Juger un jeu en joueur : repérer ce qui sonne faux et l'expliquer clairement</li>
+                            <li>Tenir compte d'une machine limitée dès la conception des niveaux</li>
+                            <li>Livrer pour de vrai : tests automatiques, versions, licences et crédits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">🙏 Crédits</h2>
+                <p class="p9-credits">Modèles et textures : Poly Haven et ambientCG (CC0) · Personnages : MakeHuman (CC0) et Mixamo, retravaillés · Sons : Freesound (CC0) · Musique des fins : VSCO 2 Community Edition (CC0) · Voix de synthèse : Qwen3-TTS (Apache 2.0) · Moteur : Godot (MIT).</p>
+            </div>
+        </section>
+
+        <section class="section portfolio-cta">
+            <div class="container">
+                <div class="cta-content slide-in-up">
+                    <h2>Envie d'y jouer ?</h2>
+                    <p>Le code du jeu est privé. Écrivez-moi pour essayer une version ou en discuter.</p>
+                    <div class="cta-buttons">
+                        <a href="../index.html#contact" class="glow-genz-button" style="text-decoration: none; display: inline-block;">Me contacter</a>
+                        <a href="../index.html#projects" class="glow-genz-button secondary" style="text-decoration: none; display: inline-block;">Retour aux projets</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/i18n/pavillon9.en.js?v=20261228"></script>
+    <script src="../js/script.js?v=20261228"></script>
+    <script>
+        // Bande-annonce sous-titrée dans la langue du site.
+        (() => {
+            const video = document.getElementById('p9-video');
+            const sync = () => {
+                const source = document.documentElement.lang === 'en' ? video.dataset.srcEn : video.dataset.srcFr;
+                if (video.getAttribute('src') !== source) {
+                    video.setAttribute('src', source);
+                }
+            };
+            sync();
+            new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+        })();
+    </script>
+</body>
+</html>

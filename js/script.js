@@ -113,7 +113,7 @@ const I18N = {
                 team: 'Projet en équipe',
                 nas: 'NAS personnel',
                 webDesc: 'Plateforme mobile-first déployée en stage de 8 semaines, base PostgreSQL en 3ème forme normale.',
-                gamesDesc: 'Deux jeux complets : 41 000 lignes de JavaScript pour Doucebrise, 571 tests automatisés pour KINETIK.',
+                gamesDesc: 'Trois jeux complets : 41 000 lignes de JavaScript pour Doucebrise, 1 021 tests automatisés pour Pavillon 9, 571 pour KINETIK.',
                 infraDesc: 'NAS personnel avec tableau de bord d\'administration, application météo auto-hébergée sous Docker.',
                 teamDesc: 'SAE pour Legrand en équipe de 5 : base de données, sécurité et recherche.',
                 teamTech: 'Vue.js · Express · base de données'
@@ -163,6 +163,7 @@ const I18N = {
                 hero: 'Portrait de Scotty',
                 delmart: 'Aperçu du site Delmart Digital : « Votre informatique, de A à Z »',
                 nas: 'Aperçu du dashboard d\'administration du NAS personnel',
+                pavillon9: 'Porte rouillée du Pavillon 9, un grand 9 peint au pochoir sous un néon vert',
                 doucebrise: 'Écran titre du jeu Doucebrise : un gros chat roux sur le toit du Café des Chats',
                 kinetik: 'Niveau du jeu KINETIK : un puzzle Sokoban futuriste avec trappes, tapis roulants et serrures',
                 meteo: 'Aperçu de l\'application météo Scott\'Météo',
@@ -193,6 +194,12 @@ const I18N = {
                 title: 'NAS Personnel — Dashboard d\'administration',
                 short: 'NAS personnel de ~2 To auto-hébergé sur un vieux ThinkPad, avec un dashboard d\'administration sur mesure : monitoring, MySQL, serveurs Minecraft.',
                 viewMore: 'Voir plus'
+            },
+            pavillon9: {
+                badge: 'Projet personnel',
+                trailer: '▶ Bande-annonce',
+                title: 'Pavillon 9 — Jeu d\'horreur',
+                short: 'Jeu d\'horreur 3D sur PC et tablette : un hôpital abandonné, et un ancien patient aveugle qui chasse au bruit. Trois chapitres, quatre fins, Godot 4.'
             },
             doucebrise: {
                 playable: '▶ Jouable en ligne',
@@ -327,7 +334,7 @@ const I18N = {
                 team: 'Team project',
                 nas: 'Personal NAS',
                 webDesc: 'Mobile-first platform deployed during an 8-week internship, PostgreSQL database in third normal form.',
-                gamesDesc: 'Two complete games: 41,000 lines of JavaScript for Doucebrise, 571 automated tests for KINETIK.',
+                gamesDesc: 'Three complete games: 41,000 lines of JavaScript for Doucebrise, 1,021 automated tests for Pavillon 9, 571 for KINETIK.',
                 infraDesc: 'Personal NAS with an admin dashboard, self-hosted weather app running on Docker.',
                 teamDesc: 'University project for Legrand in a team of 5: database, security and search.',
                 teamTech: 'Vue.js · Express · database'
@@ -377,6 +384,7 @@ const I18N = {
                 hero: 'Portrait of Scotty',
                 delmart: 'Preview of the Delmart Digital website: “Your IT, from A to Z”',
                 nas: 'Preview of the personal NAS admin dashboard',
+                pavillon9: 'Rusty door of Ward 9, a large stencilled 9 under a green neon light',
                 doucebrise: 'Title screen of the game Doucebrise: a big ginger cat on the roof of the Café des Chats',
                 kinetik: 'Level from the game KINETIK: a futuristic Sokoban puzzle with trapdoors, conveyor belts and locks',
                 meteo: 'Preview of the Scott\'Météo weather app',
@@ -407,6 +415,12 @@ const I18N = {
                 title: 'Personal NAS — Admin Dashboard',
                 short: 'A ~2 TB personal NAS self-hosted on an old ThinkPad, with a custom admin dashboard: monitoring, MySQL, Minecraft servers.',
                 viewMore: 'Learn more'
+            },
+            pavillon9: {
+                badge: 'Personal project',
+                trailer: '▶ Trailer',
+                title: 'Pavillon 9 — Horror game',
+                short: 'A 3D horror game for PC and tablet: an abandoned hospital, and a blind former patient who hunts by sound. Three chapters, four endings, Godot 4.'
             },
             doucebrise: {
                 playable: '▶ Playable online',

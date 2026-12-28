@@ -31,19 +31,20 @@ Portfolio/
 ├── css/
 │   ├── style.css
 │   ├── portfolio-style.css
-│   ├── <projet>-style.css      # Styles propres aux pages projet (nas, meteo, latice, doucebrise, kinetik, projet)
+│   ├── <projet>-style.css      # Styles propres aux pages projet (nas, meteo, latice, doucebrise, kinetik, pavillon9, projet)
 ├── js/
 │   ├── script.js              # Logique commune : nav, animations, i18n, compteurs
 │   ├── i18n/<page>.en.js      # Traductions anglaises des pages projet détaillées
 ├── assets/
 │   ├── images/
+│   ├── videos/                 # Bande-annonce de Pavillon 9 (sous-titres FR et EN)
 │   └── documents/              # CV téléchargeable
 ├── docs/
 │   ├── GUIDE_DEPLOIEMENT.md
 │   └── SEO_GOOGLE_SUBMISSION_CHECKLIST.md
 ├── pages/
 │   ├── portfolio.html          # Détail des compétences BUT Informatique
-│   ├── nas.html, meteo.html, latice.html, doucebrise.html, kinetik.html,
+│   ├── nas.html, meteo.html, latice.html, doucebrise.html, kinetik.html, pavillon9.html,
 │   │   sasonyx.html, legrand.html, netflix.html   # Pages projet détaillées
 │   └── 404.html
 ├── index.html                  # Page d'accueil
