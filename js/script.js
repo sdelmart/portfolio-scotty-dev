@@ -197,7 +197,7 @@ const I18N = {
             },
             pavillon9: {
                 badge: 'Projet personnel',
-                trailer: '▶ Bande-annonce',
+                trailer: '▶ Jouable sur PC et Android',
                 title: 'Pavillon 9 — Jeu d\'horreur',
                 short: 'Jeu d\'horreur 3D sur PC et tablette : un hôpital abandonné, et un ancien patient aveugle qui chasse au bruit. Trois chapitres, quatre fins, Godot 4.'
             },
@@ -418,7 +418,7 @@ const I18N = {
             },
             pavillon9: {
                 badge: 'Personal project',
-                trailer: '▶ Trailer',
+                trailer: '▶ Playable on PC and Android',
                 title: 'Pavillon 9 — Horror game',
                 short: 'A 3D horror game for PC and tablet: an abandoned hospital, and a blind former patient who hunts by sound. Three chapters, four endings, Godot 4.'
             },

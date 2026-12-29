@@ -53,7 +53,7 @@ globalThis.PAGE_TRANSLATIONS_EN = {
  "Pavillon 9 — jeu d'horreur": "Pavillon 9 — horror game",
  "Jeu d'horreur 3D à la première personne pour Windows et tablette Android, développé avec Godot 4 : trois chapitres, quatre fins, une créature aveugle qui chasse au bruit, textes en français et en anglais.": "A first-person 3D horror game for Windows and Android tablets, built with Godot 4: three chapters, four endings, a blind creature that hunts by sound, text in French and English.",
  "Direction du projet et game design, choix artistiques et sonores, tests de jeu jusqu'aux quatre fins. Développé en binôme avec une IA (Claude).": "Project direction and game design, art and sound choices, playtesting through all four endings. Developed pair-programming with an AI (Claude).",
- "Page détaillée et bande-annonce": "Detail page and trailer",
+ "Page du jeu, bande-annonce et téléchargement": "Game page, trailer and download",
  "1 021 tests automatisés (GUT)": "1,021 automated tests (GUT)",
  "KINETIK — Sokoban et labyrinthe": "KINETIK — Sokoban & maze",
  "Jeu de puzzle multiplateforme : 80 niveaux de Sokoban, un labyrinthe à énigmes, un éditeur de niveaux et des classements en ligne sur un serveur que j'héberge moi-même.": "A cross-platform puzzle game: 80 Sokoban levels, a riddle maze, a level editor and online leaderboards on a server I host myself.",

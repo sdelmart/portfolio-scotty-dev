@@ -33,11 +33,14 @@ Portfolio/
 │   ├── portfolio-style.css
 │   ├── <projet>-style.css      # Styles propres aux pages projet (nas, meteo, latice, doucebrise, kinetik, pavillon9, projet)
 ├── js/
+│   ├── pavillon9.js           # Cassettes, curseur 1961/1994 et schéma du bruit de la page Pavillon 9
 │   ├── script.js              # Logique commune : nav, animations, i18n, compteurs
 │   ├── i18n/<page>.en.js      # Traductions anglaises des pages projet détaillées
 ├── assets/
 │   ├── images/
-│   ├── videos/                 # Bande-annonce de Pavillon 9 (sous-titres FR et EN)
+│   ├── audio/                  # Cassettes de Pavillon 9
+│   ├── fonts/                  # Polices de la page Pavillon 9 (licences dans licences/)
+│   ├── videos/                 # Bande-annonce et accroche de Pavillon 9
 │   └── documents/              # CV téléchargeable
 ├── docs/
 │   ├── GUIDE_DEPLOIEMENT.md
