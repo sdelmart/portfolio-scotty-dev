@@ -22,7 +22,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=20260226c">
     <link rel="stylesheet" href="../css/style.css?v=20261081">
     <link rel="stylesheet" href="../css/portfolio-style.css?v=20261065">
-    <link rel="stylesheet" href="../css/pavillon9-style.css?v=20261231">
+    <link rel="stylesheet" href="../css/pavillon9-style.css?v=20270101">
 </head>
 <body>
     <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
@@ -65,6 +65,7 @@
     </header>
 
     <main id="contenu" class="p9">
+        <button class="p9-sound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p9-sound-body" d="M4 9v6h4l5 4V5L8 9z"/><path class="p9-sound-on" d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12"/><path class="p9-sound-off" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg><span></span></button>
         <section class="p9-hero" aria-labelledby="p9-titre">
             <video class="p9-hero-video" muted loop playsinline preload="metadata" poster="../assets/images/projets/pavillon9-hero.jpg" aria-hidden="true" tabindex="-1">
                 <source src="../assets/videos/pavillon9-hero.mp4" type="video/mp4">
@@ -81,29 +82,53 @@
             <button class="p9-motion" type="button" aria-pressed="false" data-fr="Arrêter la vidéo" data-en="Stop the video" data-on-fr="Relancer la vidéo" data-on-en="Play the video"></button>
         </section>
 
-        <section class="p9-story" id="histoire" aria-label="L'histoire">
-            <article class="p9-chapter">
-                <figure class="p9-shot"><img src="../assets/images/projets/pavillon9-galerie.jpg" alt="Long couloir abandonné aux fenêtres brisées, éclairé par la lune" width="1600" height="670" loading="lazy" decoding="async"></figure>
+        <section class="p9-scene" id="histoire" data-ambience="wind">
+            <img class="p9-scene-bg" src="../assets/images/projets/pavillon9-galerie.jpg" alt="Long couloir abandonné aux fenêtres brisées, éclairé par la lune" width="1600" height="670" loading="lazy" decoding="async">
+            <div class="p9-scene-body">
                 <div class="p9-text">
                     <h2>Octobre 1994</h2>
                     <p>Élise a 24 ans. Elle étudie l'histoire, et son mémoire porte sur la psychiatrie des années 60. Un soir de pluie, elle entre seule dans l'hôpital psychiatrique de Saint-Aubin, fermé depuis quinze ans. Elle enregistre tout ce qu'elle voit.</p>
                     <p>Elle n'est jamais ressortie.</p>
                 </div>
                 <div class="p9-tape" data-tape="elise"></div>
-            </article>
+            </div>
+        </section>
 
-            <article class="p9-chapter p9-chapter-flip">
-                <figure class="p9-shot"><img src="../assets/images/projets/pavillon9-lettre.jpg" alt="Jeune homme en pyjama rayé écrivant une lettre à la lampe" width="1600" height="670" loading="lazy" decoding="async"></figure>
+        <section class="p9-torch" data-ambience="wind" aria-labelledby="p9-lampe">
+            <div class="p9-torch-view" tabindex="0" role="group" data-label-fr="Couloir dans le noir. Déplacez la lampe avec la souris, le doigt ou les flèches du clavier." data-label-en="Corridor in the dark. Move the torch with the mouse, a finger or the arrow keys.">
+                <img class="p9-torch-dark" src="../assets/images/projets/pavillon9-lampe-noir.webp" alt="Couloir de l'hôpital plongé dans le noir, une veilleuse verte au fond" width="1600" height="900" loading="lazy" decoding="async">
+                <div class="p9-torch-light" aria-hidden="true"><i data-stage="0"></i><i data-stage="1"></i><i data-stage="2"></i><i data-stage="3"></i></div>
+                <div class="p9-torch-text">
+                    <h2 id="p9-lampe">Prenez la lampe</h2>
+                    <p class="p9-torch-line" role="status"></p>
+                    <button class="p9-button p9-button-ghost p9-torch-again" type="button" hidden>Changer les piles</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="p9-file" data-ambience="hum" aria-labelledby="p9-dossier">
+            <article class="p9-paper p9-form">
+                <p class="p9-form-head">Hôpital départemental de Saint-Aubin</p>
+                <h2 id="p9-dossier">Fiche d'admission n° 9-14</h2>
+                <figure class="p9-photo"><img src="../assets/images/projets/pavillon9-photo.webp" alt="Photo d'identité de Lucien Garnier en 1961, costume et cravate rayée, tampon de l'hôpital" width="520" height="650" loading="lazy" decoding="async"><figcaption>L. Garnier, 3.5.61</figcaption></figure>
+                <p>GARNIER Lucien, 26 ans, menuisier</p>
+                <p>Entrée : 3 mai 1961</p>
+                <p>Insomnies depuis l'Algérie. Sursaute au moindre bruit.</p>
+                <p>Ouïe : <u>remarquable</u>. Vue : <s>10/10</s> <em>sans objet.</em></p>
+                <p>Transfert au Pavillon 9. <u>Programme L.</u></p>
+                <p class="p9-sign">Dr A. Vasseur</p>
+                <span class="p9-stamp" aria-hidden="true">9-14</span>
+            </article>
+            <div class="p9-file-side">
                 <div class="p9-text">
-                    <h2>Mai 1961</h2>
-                    <p>Lucien Garnier a 26 ans. Il est interné pour une dépression, au retour de la guerre d'Algérie. Sa mère signe un papier qu'elle n'a pas bien lu, et il devient le patient 9-14.</p>
+                    <p>Lucien est interné pour une dépression, au retour de la guerre. Sa mère a signé un papier qu'elle n'a pas bien lu.</p>
                     <p>Au Pavillon 9, le docteur Vasseur veut fabriquer un soignant parfait, qui n'a peur de rien. Il lui ferme les yeux. Puis il lui apprend une seule chose : ramener les patients.</p>
                 </div>
                 <div class="p9-tape" data-tape="vasseur"></div>
-            </article>
+            </div>
         </section>
 
-        <section class="p9-compare-section" aria-labelledby="p9-lit">
+        <section class="p9-compare-section" data-ambience="evening" aria-labelledby="p9-lit">
             <div class="p9-text">
                 <h2 id="p9-lit">Le lit 14</h2>
                 <p>Dans le jeu, on traverse le même dortoir à deux époques. Faites glisser pour passer de l'une à l'autre.</p>
@@ -116,22 +141,27 @@
                 <span class="p9-compare-line" aria-hidden="true"></span>
                 <input type="range" min="0" max="100" value="50" data-label-fr="Passer de 1961 à 1994" data-label-en="Move between 1961 and 1994">
             </div>
+            <aside class="p9-paper p9-chart" aria-label="Feuille de lit n° 14">
+                <p><u>4 juin, dimanche.</u> Photographié par le Dr Vasseur. N'a pas cligné.</p>
+                <p><u>5 juin.</u> Transféré au Pavillon 9. M'a dit : « À ce soir, ma sœur. »</p>
+                <p class="p9-pencil">Je laisse la veilleuse.</p>
+            </aside>
         </section>
 
-        <section class="p9-story" aria-label="L'histoire, suite">
-            <article class="p9-chapter">
-                <figure class="p9-shot"><img src="../assets/images/projets/pavillon9-blanchisserie.jpg" alt="Lucien devant une table de la blanchisserie, entre les draps suspendus" width="1600" height="670" loading="lazy" decoding="async"></figure>
+        <section class="p9-scene p9-scene-right" data-ambience="hum">
+            <img class="p9-scene-bg" src="../assets/images/projets/pavillon9-blanchisserie.jpg" alt="Lucien devant une table de la blanchisserie, entre les draps suspendus" width="1600" height="670" loading="lazy" decoding="async">
+            <div class="p9-scene-body">
                 <div class="p9-text">
                     <h2>Avril 1979</h2>
                     <p>L'hôpital ferme. L'enquête est étouffée, les médecins partent. Personne ne prévient Lucien que c'est fini. Alors il continue : il fait les lits, il plie les draps, il écoute.</p>
                 </div>
                 <div class="p9-tape" data-tape="marthe"></div>
-            </article>
-
-            <div class="p9-tonight">
-                <h2>Cette nuit, c'est vous</h2>
-                <p>Trois semaines après la disparition d'Élise, la police a classé l'affaire. Vous êtes son frère ou sa sœur. Vous avez une lampe, un walkman et les cassettes qu'elle a laissées. Lui, il est toujours en bas.</p>
             </div>
+        </section>
+
+        <section class="p9-tonight" data-ambience="rain">
+            <h2>Cette nuit, c'est vous</h2>
+            <p>Trois semaines après la disparition d'Élise, la police a classé l'affaire. Vous êtes son frère ou sa sœur. Vous avez une lampe, un walkman et les cassettes qu'elle a laissées. Lui, il est toujours en bas.</p>
         </section>
 
         <section class="p9-block" id="bande-annonce" aria-labelledby="p9-ba">
@@ -142,19 +172,20 @@
             <p class="p9-small">Tous les plans sont filmés dans le jeu. Mettez un casque.</p>
         </section>
 
-        <section class="p9-block" id="bruit" aria-labelledby="p9-ecoute">
+        <section class="p9-block" id="bruit" data-ambience="wind" aria-labelledby="p9-ecoute">
             <div class="p9-text">
                 <h2 id="p9-ecoute">Ce que Lucien entend</h2>
                 <p>Chaque geste fait un bruit, et chaque bruit porte jusqu'à une distance précise. Voici les vraies valeurs du jeu. Choisissez un geste, puis déplacez Lucien.</p>
             </div>
             <div class="p9-noise">
                 <div class="p9-gestures" role="group" data-label-fr="Votre geste" data-label-en="Your move">
-                    <button type="button" data-radius="1" aria-pressed="false">Avancer accroupi</button>
-                    <button type="button" data-radius="4" aria-pressed="true">Marcher</button>
-                    <button type="button" data-radius="8" aria-pressed="false">Ouvrir une porte d'un coup</button>
-                    <button type="button" data-radius="14" aria-pressed="false">Courir</button>
-                    <button type="button" data-radius="18" data-lure aria-pressed="false">Lancer une bouteille</button>
+                    <button type="button" data-radius="1" data-sound="crouch" aria-pressed="false">Avancer accroupi</button>
+                    <button type="button" data-radius="4" data-sound="walk" aria-pressed="true">Marcher</button>
+                    <button type="button" data-radius="8" data-sound="door" aria-pressed="false">Ouvrir une porte d'un coup</button>
+                    <button type="button" data-radius="14" data-sound="run" aria-pressed="false">Courir</button>
+                    <button type="button" data-radius="18" data-sound="bottle" data-lure aria-pressed="false">Lancer une bouteille</button>
                 </div>
+                <div class="p9-paper p9-map"><p class="p9-map-title">Plan d'évacuation, rez-de-chaussée</p>
                 <svg class="p9-plan" viewBox="0 0 900 300" aria-hidden="true" focusable="false">
                     <g class="p9-plan-walls">
                         <path d="M0 80H150M200 80H420M470 80H690M740 80H900M0 220H290M340 220H560M610 220H900"/>
@@ -166,7 +197,7 @@
                     <path class="p9-door-closed" d="M130 80V220"/>
                     <g class="p9-you"><circle cx="90" cy="150" r="9"/></g>
                     <g class="p9-him"><ellipse cx="0" cy="0" rx="9" ry="24"/><circle cx="-5" cy="0" r="10"/></g>
-                </svg>
+                </svg></div>
                 <div class="p9-distance">
                     <input id="p9-distance" type="range" min="2" max="26" step="0.5" value="10" data-label-fr="Distance entre vous et Lucien" data-label-en="Distance between you and Lucien">
                     <div class="p9-check"><input id="p9-porte" type="checkbox"><p><label for="p9-porte">Une porte fermée entre vous</label></p></div>
@@ -198,12 +229,20 @@
             <figure><img src="../assets/images/projets/pavillon9-lucien.jpg" alt="Lucien de face, les bras écartés, dans un couloir carrelé" width="1600" height="670" loading="lazy" decoding="async"><figcaption>Lucien, patient 9-14</figcaption></figure>
         </section>
 
+        <section class="p9-walk" data-ambience="ward" aria-label="La porte du Pavillon 9">
+            <div class="p9-walk-stage">
+                <img class="p9-walk-still" src="../assets/images/projets/pavillon9-marche/000.webp" alt="Porte rouillée du Pavillon 9, un grand 9 peint au pochoir sous un néon vert" width="1280" height="720" loading="lazy" decoding="async">
+                <canvas width="1280" height="720" aria-hidden="true"></canvas>
+                <p class="p9-caption"></p>
+            </div>
+        </section>
+
         <section class="p9-download" id="telecharger" aria-labelledby="p9-dl">
             <h2 id="p9-dl">Télécharger Pavillon 9</h2>
             <p class="p9-small" data-release>Gratuit, version 1.2.0. Textes en français et en anglais, voix en français.</p>
             <p class="p9-soon" role="status" hidden></p>
             <div class="p9-platforms">
-                <div class="p9-platform" data-os="windows">
+                <div class="p9-platform p9-paper" data-os="windows">
                     <h3>Windows</h3>
                     <a class="p9-button" data-file="Pavillon9-Windows-Installateur.exe" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-Windows-Installateur.exe">Télécharger l'installateur</a>
                     <p class="p9-small" data-size="Pavillon9-Windows-Installateur.exe">Installateur, 239 Mo. Windows 10 ou 11, 64 bits, carte graphique compatible Vulkan.</p>
@@ -213,7 +252,7 @@
                     </ol>
                     <p class="p9-small"><a class="p9-other" data-file="Pavillon9-Windows.zip" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-Windows.zip">Version sans installation (zip)</a></p>
                 </div>
-                <div class="p9-platform" data-os="linux">
+                <div class="p9-platform p9-paper" data-os="linux">
                     <h3>Linux</h3>
                     <a class="p9-button" data-file="Pavillon9-Linux.AppImage" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-Linux.AppImage">Télécharger l'AppImage</a>
                     <p class="p9-small" data-size="Pavillon9-Linux.AppImage">Un seul fichier, 268 Mo. Ubuntu, Mint, Debian, Fedora, Arch, openSUSE et la plupart des autres, 64 bits.</p>
@@ -223,7 +262,7 @@
                     </ol>
                     <p class="p9-small"><a class="p9-other" data-file="Pavillon9-Linux.tar.gz" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-Linux.tar.gz">Archive classique (tar.gz)</a></p>
                 </div>
-                <div class="p9-platform" data-os="macos">
+                <div class="p9-platform p9-paper" data-os="macos">
                     <h3>Mac</h3>
                     <a class="p9-button" data-file="Pavillon9-macOS.zip" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-macOS.zip">Télécharger pour Mac</a>
                     <p class="p9-small" data-size="Pavillon9-macOS.zip">Fichier zip, 274 Mo. Puces Apple et Intel.</p>
@@ -233,7 +272,7 @@
                         <li>Allez dans Réglages Système, Confidentialité et sécurité, puis cliquez sur « Ouvrir quand même ».</li>
                     </ol>
                 </div>
-                <div class="p9-platform" data-os="android">
+                <div class="p9-platform p9-paper" data-os="android">
                     <h3>Tablette Android</h3>
                     <a class="p9-button" data-file="Pavillon9-Android.apk" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.2.0/Pavillon9-Android.apk">Télécharger pour Android</a>
                     <p class="p9-small" data-size="Pavillon9-Android.apk">Fichier apk, 347 Mo. Réglé pour la Galaxy Tab S9, puce ARM 64 bits.</p>
@@ -313,8 +352,8 @@
         </section>
     </main>
 
-    <script src="../js/i18n/pavillon9.en.js?v=20261231"></script>
-    <script src="../js/script.js?v=20261231"></script>
-    <script src="../js/pavillon9.js?v=20261231"></script>
+    <script src="../js/i18n/pavillon9.en.js?v=20270101"></script>
+    <script src="../js/script.js?v=20270101"></script>
+    <script src="../js/pavillon9.js?v=20270101"></script>
 </body>
 </html>
