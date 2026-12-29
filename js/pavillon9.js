@@ -152,6 +152,12 @@
     plan.addEventListener('pointerdown', drag);
     plan.addEventListener('pointermove', drag);
 
+    // Le système du visiteur passe en premier.
+    const agent = navigator.userAgent;
+    const system = /Android/.test(agent) ? 'android' : /Windows/.test(agent) ? 'windows' : /Macintosh/.test(agent) ? 'macos' : /Linux/.test(agent) ? 'linux' : '';
+    const mine = document.querySelector(`.p9-platform[data-os="${system}"]`);
+    mine?.parentElement.prepend(mine);
+
     // Téléchargement : dernière version « pavillon9-v… » publiée sur le dépôt public du portfolio.
     // Rien de publié : boutons en attente. GitHub injoignable : les liens de la page restent.
     const soon = document.querySelector('.p9-soon');
@@ -160,10 +166,11 @@
         if (release === undefined) {
             return;
         }
-        soon.hidden = release !== null;
-        soon.textContent = say('Le téléchargement ouvre très bientôt.', 'Downloads open very soon.');
+        const files = release?.assets.map((asset) => asset.name) ?? [];
+        soon.hidden = [...document.querySelectorAll('.p9-button[data-file]')].every((link) => files.includes(link.dataset.file));
+        soon.textContent = files.length ? say('Les versions en gris arrivent très bientôt.', 'Greyed-out versions are coming very soon.') : say('Le téléchargement ouvre très bientôt.', 'Downloads open very soon.');
         document.querySelectorAll('[data-file]').forEach((link) => {
-            const file = release?.assets.find((asset) => asset.name === `Pavillon9-${link.dataset.file}.${link.dataset.file === 'Windows' ? 'zip' : 'apk'}`);
+            const file = release?.assets.find((asset) => asset.name === link.dataset.file);
             link.toggleAttribute('aria-disabled', !file);
             if (!file) {
                 link.removeAttribute('href');
@@ -171,7 +178,9 @@
             }
             link.href = file.browser_download_url;
             const size = document.querySelector(`[data-size="${link.dataset.file}"]`);
-            size.textContent = size.textContent.replace(/\d+ (Mo|MB)/, `${Math.round(file.size / 1048576)} $1`);
+            if (size) {
+                size.textContent = size.textContent.replace(/\d+ (Mo|MB)/, `${Math.round(file.size / 1048576)} $1`);
+            }
         });
         if (release) {
             const line = document.querySelector('[data-release]');
