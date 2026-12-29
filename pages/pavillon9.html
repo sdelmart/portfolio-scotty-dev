@@ -22,7 +22,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=20260226c">
     <link rel="stylesheet" href="../css/style.css?v=20261081">
     <link rel="stylesheet" href="../css/portfolio-style.css?v=20261065">
-    <link rel="stylesheet" href="../css/pavillon9-style.css?v=20261229b">
+    <link rel="stylesheet" href="../css/pavillon9-style.css?v=20261229c">
 </head>
 <body>
     <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
@@ -200,12 +200,13 @@
 
         <section class="p9-download" id="telecharger" aria-labelledby="p9-dl">
             <h2 id="p9-dl">Télécharger Pavillon 9</h2>
-            <p class="p9-small">Gratuit, version 1.1.1. Textes en français et en anglais, voix en français.</p>
+            <p class="p9-small" data-release>Gratuit, version 1.1.1. Textes en français et en anglais, voix en français.</p>
+            <p class="p9-soon" role="status" hidden></p>
             <div class="p9-platforms">
                 <div class="p9-platform">
                     <h3>Windows</h3>
-                    <a class="p9-button" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.1.1/Pavillon9-Windows.zip">Télécharger pour Windows</a>
-                    <p class="p9-small">Fichier zip, 285 Mo. Windows 10 ou 11, 64 bits, carte graphique compatible Vulkan.</p>
+                    <a class="p9-button" data-file="Windows" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.1.1/Pavillon9-Windows.zip">Télécharger pour Windows</a>
+                    <p class="p9-small" data-size="Windows">Fichier zip, 285 Mo. Windows 10 ou 11, 64 bits, carte graphique compatible Vulkan.</p>
                     <ol>
                         <li>Extrayez tout le zip dans un dossier.</li>
                         <li>Lancez <strong>Pavillon9.exe</strong>.</li>
@@ -214,8 +215,8 @@
                 </div>
                 <div class="p9-platform">
                     <h3>Tablette Android</h3>
-                    <a class="p9-button" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.1.1/Pavillon9-Android.apk">Télécharger pour Android</a>
-                    <p class="p9-small">Fichier apk, 316 Mo. Réglé pour la Galaxy Tab S9, puce ARM 64 bits.</p>
+                    <a class="p9-button" data-file="Android" href="https://github.com/sdelmart/portfolio-scotty-dev/releases/download/pavillon9-v1.1.1/Pavillon9-Android.apk">Télécharger pour Android</a>
+                    <p class="p9-small" data-size="Android">Fichier apk, 316 Mo. Réglé pour la Galaxy Tab S9, puce ARM 64 bits.</p>
                     <ol>
                         <li>Ouvrez cette page depuis la tablette et téléchargez l'apk.</li>
                         <li>Touchez le fichier, puis autorisez l'installation depuis votre navigateur.</li>
@@ -294,6 +295,6 @@
 
     <script src="../js/i18n/pavillon9.en.js?v=20261229b"></script>
     <script src="../js/script.js?v=20261230"></script>
-    <script src="../js/pavillon9.js?v=20261229b"></script>
+    <script src="../js/pavillon9.js?v=20261229c"></script>
 </body>
 </html>

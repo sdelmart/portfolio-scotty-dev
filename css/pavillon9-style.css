@@ -45,6 +45,8 @@ html { scroll-padding-top: 80px; }
     transition: background-color 0.2s, color 0.2s;
 }
 .p9-button:hover { background: var(--accent-2); }
+.p9-button[aria-disabled] { border-color: #4a5560; background: none; color: var(--muted); cursor: default; }
+.p9-soon { color: var(--accent-2); font: 1.25rem/1.4 'P9 Machine', monospace; }
 .p9-button-ghost { background: rgba(8, 11, 16, 0.55); border-color: #6b7884; color: var(--text); }
 .p9-button-ghost:hover { background: var(--text); color: #10151b; }
 .p9-actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; padding: 0; list-style: none; }

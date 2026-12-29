@@ -152,6 +152,41 @@
     plan.addEventListener('pointerdown', drag);
     plan.addEventListener('pointermove', drag);
 
+    // Téléchargement : dernière version « pavillon9-v… » publiée sur le dépôt public du portfolio.
+    // Rien de publié : boutons en attente. GitHub injoignable : les liens de la page restent.
+    const soon = document.querySelector('.p9-soon');
+    let release;
+    const showRelease = () => {
+        if (release === undefined) {
+            return;
+        }
+        soon.hidden = release !== null;
+        soon.textContent = say('Le téléchargement ouvre très bientôt.', 'Downloads open very soon.');
+        document.querySelectorAll('[data-file]').forEach((link) => {
+            const file = release?.assets.find((asset) => asset.name === `Pavillon9-${link.dataset.file}.${link.dataset.file === 'Windows' ? 'zip' : 'apk'}`);
+            link.toggleAttribute('aria-disabled', !file);
+            if (!file) {
+                link.removeAttribute('href');
+                return;
+            }
+            link.href = file.browser_download_url;
+            const size = document.querySelector(`[data-size="${link.dataset.file}"]`);
+            size.textContent = size.textContent.replace(/\d+ (Mo|MB)/, `${Math.round(file.size / 1048576)} $1`);
+        });
+        if (release) {
+            const line = document.querySelector('[data-release]');
+            line.textContent = line.textContent.replace(/version [\d.]*\d/, `version ${release.tag_name.replace('pavillon9-v', '')}`);
+        }
+    };
+    refreshers.push(showRelease);
+    fetch('https://api.github.com/repos/sdelmart/portfolio-scotty-dev/releases?per_page=30')
+        .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
+        .then((releases) => {
+            release = releases.find((item) => item.tag_name.startsWith('pavillon9-v') && item.assets.length > 0) ?? null;
+            showRelease();
+        })
+        .catch(() => {});
+
     // Bande-annonce sous-titrée dans la langue du site.
     const video = document.getElementById('p9-video');
     video.addEventListener('play', () => players.forEach((audio) => audio.pause()));
