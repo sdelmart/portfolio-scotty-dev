@@ -67,7 +67,7 @@ globalThis.PAGE_TRANSLATIONS_EN = {
  "La porte du Pavillon 9": "The door to Ward 9",
  "Télécharger Pavillon 9": "Download Ward 9",
  "Le téléchargement échoue ? Prenez l'apk sur GitHub": "Download failing? Get the apk from GitHub",
- "Gratuit, version 1.2.1. Textes en français et en anglais, voix en français.": "Free, version 1.2.1. Text in English and French, voices in French.",
+ "Gratuit, version 1.2.2. Textes en français et en anglais, voix en français.": "Free, version 1.2.2. Text in English and French, voices in French.",
  "Si Windows affiche une fenêtre d'avertissement bleue, cliquez sur « Informations complémentaires », puis « Exécuter quand même ». Le jeu n'est pas signé, un certificat est payant.": "If Windows shows a blue warning window, click “More info”, then “Run anyway”. The game isn't signed, because certificates cost money.",
  "Tablette Android": "Android tablet",
  "Télécharger pour Android": "Download for Android",
